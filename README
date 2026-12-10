@@ -1,0 +1,18 @@
+# Skill Swap Platform
+
+A web platform project for peer-to-peer skill sharing. The repository includes Firebase configuration, cloud functions, scripts, and public application assets.
+
+## Project areas
+
+- `cloud-functions/` and `functions/` — server-side functions.
+- `public/` — browser-facing assets.
+- `scripts/` — project scripts.
+- `firebase.json`, `firestore.rules`, and `storage.rules` — Firebase and data-access configuration.
+
+## Setup
+
+Review the project configuration and any environment-specific requirements before deployment. Firebase credentials and service settings must be configured for the Firebase project you control. Do not commit private credentials.
+
+## License
+
+Original project code is licensed under the MIT License. See [LICENSE](LICENSE).
